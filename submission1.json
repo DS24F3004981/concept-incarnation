@@ -1,0 +1,6 @@
+{
+  "prompt": "Cinematic documentary photograph of a lone blindfolded hiker descending a fog-covered mountain, feeling the slope underfoot, multiple valleys visible, photorealistic, natural lighting. No diagrams, no text, no labels, no mathematical notation, no floating elements.",
+  "model": "DALL-E 3 via ChatGPT",
+  "concept": "gradient descent",
+  "metaphor": "Blindfolded hiker follows only local slope without global knowledge, representing optimization via local gradient steps."
+}
